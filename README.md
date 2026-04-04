@@ -51,7 +51,9 @@ npm run dev
 
 ## 🖥️ 桌面端下载工具
 
-原版 Python tkinter 桌面应用，下载发布版请访问 [GitHub Releases](https://github.com/happycola233/tchMaterial-parser/releases)。
+原版 Python tkinter 桌面应用，源码在 `desktop-app/` 目录。
+
+下载发布版请访问 [GitHub Releases](https://github.com/happycola233/tchMaterial-parser/releases)。
 
 ---
 

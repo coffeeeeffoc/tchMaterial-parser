@@ -5,7 +5,7 @@ import os
 is_mac = sys.platform.startswith('darwin')
 
 a = Analysis(
-    ['src/tchMaterial-parser.pyw'],
+    ['desktop-app/tchMaterial-parser.pyw'],
     pathex=[],
     binaries=[],
     datas=[],
@@ -52,7 +52,7 @@ if is_mac:
     app = BUNDLE(
         coll,
         name='tchMaterial-parser.app',
-        icon='src/logo.icns',
+        icon='desktop-app/logo.icns',
         bundle_identifier=None,
     )
 
@@ -77,5 +77,5 @@ else:
         codesign_identity=None,
         entitlements_file=None,
         version='version.txt',
-        icon=['src/favicon_48x48.ico'],
+        icon=['desktop-app/favicon_48x48.ico'],
     )
